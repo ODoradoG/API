@@ -1,13 +1,9 @@
-# API de Estadis de Fútbol
+url: https://api-nine-kappa-71.vercel.app/
 
-## 🔗 Projecte Desplegat a Vercel
-
-**URL:** https://api-estadis.vercel.app/
-
-## 📡 Endpoints de l'API
-
-- [GET /list](https://api-estadis.vercel.app/list)
-- [POST /add](https://api-estadis.vercel.app/add)
-- [GET /list/:dataini/:datafi](https://api-estadis.vercel.app/list/1990/2000)
-- [PUT /update/:id](https://api-estadis.vercel.app/update/507f1f77bcf86cd799439011)
-- [DELETE /delete/:id](https://api-estadis.vercel.app/delete/507f1f77bcf86cd799439011)
+Endpoints:
+-root: https://api-nine-kappa-71.vercel.app/
+-list: https://api-nine-kappa-71.vercel.app/list
+-add: https://api-nine-kappa-71.vercel.app/add
+-list entre date: https://api-nine-kappa-71.vercel.app/list/:dataini/:datafi
+-put: https://api-nine-kappa-71.vercel.app/update/:id
+-delete: https://api-nine-kappa-71.vercel.app/delete/:id
